@@ -1086,6 +1086,11 @@ strong{ font-weight:var(--fw-bold); }
 .visit{ margin-top:var(--space-24); padding:var(--space-24); background:var(--color-brand-light); color:var(--color-text); border-radius:var(--radius-16); }
 .visit__org{ font-weight:var(--fw-bold); margin-bottom:var(--space-8); }
 .final__visit{ max-width:var(--measure); margin:var(--space-24) auto 0; text-align:center; color:var(--color-on-dark); }
+
+.timeline > li{ align-items:flex-start; }
+.timeline > li{ line-height:var(--badge); }
+.timeline__text{ line-height:1.6; padding-top:calc((var(--badge) - 1.6em) / 2); }
+.timeline > li:not(:last-child)::after{ height:calc(100% - var(--badge) + var(--space-24)); }
 /* =========================================================
    フッター
    ========================================================= */
@@ -1610,7 +1615,7 @@ strong{ font-weight:var(--fw-bold); }
       <h2 class="sec-title" id="step-title">あなたに<span class="kw">合った始め方</span>を。</h2>
     </header>
 
-    <p class="route-legend reveal"><span class="num-badge num-badge--extra" aria-hidden="true">03</span>黄色の番号は、はじめて開業する方だけのステップです</p>
+    <p class="route-legend reveal"><span class="num-badge num-badge--extra" aria-hidden="true"></span>黄色の03・04（開業支援・開校）は、はじめて開業する方だけのステップです。<br>教室をお持ちの方は、この2つがないため04で終わります。</p>
     <div class="two-col">
       <article class="card route reveal">
         <h3><span class="pill">教室をお持ちの方</span></h3>
@@ -1627,8 +1632,8 @@ strong{ font-weight:var(--fw-bold); }
         <ol class="timeline">
           <li><span class="num-badge">01</span>個別相談</li>
           <li><span class="num-badge">02</span>認定講習</li>
-          <li class="is-extra"><span class="num-badge num-badge--extra">03</span><span>開業支援<span class="opt">（任意・必要な分だけ）</span> <span class="extra-tag">はじめての方のみ</span></span></li>
-          <li class="is-extra"><span class="num-badge num-badge--extra">04</span><span>開校 <span class="extra-tag">はじめての方のみ</span></span></li>
+          <li class="is-extra"><span class="num-badge num-badge--extra">03</span><span class="timeline__text">開業支援（任意・必要な分だけ）<span class="extra-tag">はじめての方のみ</span></span></li>
+          <li class="is-extra"><span class="num-badge num-badge--extra">04</span><span class="timeline__text">開校<span class="extra-tag">はじめての方のみ</span></span></li>
           <li><span class="num-badge">05</span>提携</li>
           <li><span class="num-badge">06</span>交流会に参加</li>
         </ol>
@@ -1675,7 +1680,7 @@ strong{ font-weight:var(--fw-bold); }
           <p class="plan__target">しっかりサポートを受けて、1人目の生徒さんとの出会いまで伴走してほしい方へ。</p>
           <p class="plan__limit"><span class="pill">毎月2名限定</span><span class="plan__limit-why">代表が直接伴走するため、プレミアムは毎月2名までとしています。</span></p>
           <dl class="plan__facts">
-            <div><dt>期間</dt><dd>最大6か月。最初の生徒さんが付くまで伴走します（最長1年）</dd></div>
+            <div><dt>期間</dt><dd>最初の生徒さんが付くまで伴走します（最長1年）</dd></div>
             <div><dt>ミーティング</dt><dd>週1回（60分）＋優先対応</dd></div>
           </dl>
           <p class="plan__disclaimer">生徒さんが集まることを保証するものではありません。集客のやり方を一緒に考え、面談の準備から振り返りまで伴走します。</p>
